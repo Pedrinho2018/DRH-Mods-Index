@@ -1,0 +1,17 @@
+{
+  "id": "proximity_circle",
+  "name": "Proximity Circle",
+  "version": "0.9.0",
+  "author": "Astra",
+  "description": "Marks floor traps, destructible trap objects, and live trigger states in a DRH-styled HUD. Press R to toggle.",
+  "longDescription": "Shows clear warnings on the dungeon floor, directly on breakable trap objects, and in a Dungeon Rampage-styled HUD card so you always know what nearby triggers will unleash—and whether they have already fired.\n\n- **Step-triggered hazards (comic-inked rings):** Marks where walking close sets off a trap, locked gate, or ambush with distinct shapes for Bosses, ambushes, traps, gates, and party-gather triggers—and live floor feedback that pulses when stepped on/firing and fades once cleared.\n- **Breakable trap objects (rose-magenta rim & specular gleam):** Destructible barrels, cages, statues, eggs, and huts that spawn enemies, mini-bosses, or traps when damaged or destroyed show a crisp rose-magenta outline and periodic specular gleam (double-heartbeat for Boss props), then dim once already triggered.\n- **Native Trap Inspector HUD:** Sits cleanly in the top-right HUD rail (never blocking enemies ahead of you) with carved DRH wood/gold chrome, outcome-first rows, and live status chips (**STEP OFF!**, **NO BREAK**, **<N> ALIVE**, **FIRING!**, **ARMED**, **CLEARED**).\n- **Only real threats:** Skips cosmetic camera/sound cues, secret walls, harmless scenery, and objects you are supposed to smash to stop spawners.\n- **Updates as you explore:** Automatically marks newly revealed areas when secret rooms open.\n\n## Controls\n\n- Press **R** to show or hide all rings, object highlights, and the HUD (you can rebind this key under **CONTROLS** in the settings menu).",
+  "api": "1.4",
+  "drh": "18",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/FelipeLael/DRH-Mod-ProximityCircle/releases/download/v0.9.0/proximity_circle-0.9.0.zip",
+  "size": 50301,
+  "sha256": "988764eede682af2a6395e39df2499368814bf9bffa2897cbc81874eda819653",
+  "source": "https://github.com/FelipeLael/DRH-Mod-ProximityCircle"
+}
