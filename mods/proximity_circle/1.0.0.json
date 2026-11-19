@@ -1,0 +1,17 @@
+{
+  "id": "proximity_circle",
+  "name": "Proximity Circle",
+  "version": "1.0.0",
+  "author": "Astra",
+  "description": "Marks floor traps, destructible trap objects, and live trigger states in a DRH-styled HUD. Press R to toggle.",
+  "longDescription": "Shows clear warnings on the dungeon floor, directly on breakable trap objects, and in a Dungeon Rampage-styled HUD card so you always know what nearby triggers will unleash—and whether they have already fired.\n\n- **Step-triggered hazards (etched dungeon rings):** Restrained mineral-toned floor markings (Aged Terracotta traps, Tarnished Brass ambushes, Muted Plum-Burgundy Boss double-seals, Weathered Verdigris gates) with distinct CVD-safe shapes, active ember pop-out when stepped on or firing, and faded ash traces once cleared.\n- **Breakable trap objects (world-space anti-affordance signifiers):** Destructible barrels, cages, statues, eggs, and huts that unleash enemies, mini-bosses, or traps show an overhead prohibition badge with a skull / crowned Boss skull / hazard icon (rattling subtly when you get close), an iron containment collar around their base, and a muted crimson/burgundy sprite rim—so they clearly read *\"do not break\"* instead of *\"shiny loot\"*.\n- **Native Trap Inspector HUD:** Sits cleanly in the top-right HUD rail (never blocking enemies ahead of you) with carved DRH wood/gold chrome, outcome-first rows, and live status chips (**STEP OFF!**, **NO BREAK**, **<N> ALIVE**, **FIRING!**, **ARMED**, **CLEARED**).\n- **Only real threats:** Skips cosmetic camera/sound cues, secret walls, harmless scenery, and objects you are supposed to smash to stop spawners.\n- **Updates as you explore:** Automatically marks newly revealed areas when secret rooms open.\n\n## Controls\n\n- Press **R** to show or hide all rings, object highlights, and the HUD (you can rebind this key under **CONTROLS** in the settings menu).",
+  "api": "1.4",
+  "drh": "18",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/FelipeLael/DRH-Mod-ProximityCircle/releases/download/v1.0.0/proximity_circle-1.0.0.zip",
+  "size": 53585,
+  "sha256": "ea44a21826ac58fa0e94d99bd4e5763a3a8af72806a0228a7914cf7cdd8e560c",
+  "source": "https://github.com/FelipeLael/DRH-Mod-ProximityCircle"
+}
